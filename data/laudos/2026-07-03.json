@@ -9,11 +9,11 @@
     "so": "Windows 11",
     "comprado_em": null
   },
-  "aferido_em": "2026-07-03T15:27:46+00:00",
+  "aferido_em": "2026-07-03T16:00:13+00:00",
   "agente": {
     "nome": "lastro-agent",
-    "versao": "1.5.0",
-    "sha256": "95eb4a0941fec76363f72d090accc98cb8549751979b5b3809b0316df6bac4f6"
+    "versao": "1.6.0",
+    "sha256": "4e0d4a261e40494291791250f27596681a2e04eca37595268d68eb924bbbf670"
   },
   "orgaos": {
     "ssd": {
@@ -22,7 +22,7 @@
       "estado": "saudavel"
     },
     "memoria": {
-      "desgaste": 0.77,
+      "desgaste": 0.72,
       "swap_frequente": false,
       "estado": "atencao"
     }
