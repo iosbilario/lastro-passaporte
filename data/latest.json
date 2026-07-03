@@ -1,30 +1,36 @@
 {
-  "versao": "1",
-  "serie": "BR-69-68D7",
-  "maquina": {
-    "modelo": "20W1S6UD00",
-    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
-    "ram_gb": 16,
-    "armazenamento_gb": 256,
-    "so": "Windows 11",
-    "comprado_em": null
-  },
-  "aferido_em": "2026-07-03T16:00:13+00:00",
-  "agente": {
-    "nome": "lastro-agent",
-    "versao": "1.6.0",
-    "sha256": "4e0d4a261e40494291791250f27596681a2e04eca37595268d68eb924bbbf670"
-  },
-  "orgaos": {
-    "ssd": {
-      "desgaste": 0.13,
-      "valor_cru": "Percentage Used: 13%",
-      "estado": "saudavel"
-    },
-    "memoria": {
-      "desgaste": 0.72,
-      "swap_frequente": false,
-      "estado": "atencao"
-    }
-  }
+    "versao":  "1",
+    "serie":  "BR-69-68D7",
+    "maquina":  {
+                    "modelo":  "20W1S6UD00",
+                    "cpu":  "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+                    "ram_gb":  16,
+                    "armazenamento_gb":  256,
+                    "so":  "Windows 11 Pro",
+                    "comprado_em":  null
+                },
+    "aferido_em":  "2026-07-03T20:41:56Z",
+    "agente":  {
+                   "nome":  "lastro-agent",
+                   "versao":  "1.7.0",
+                   "sha256":  "238f56b1b4f73b2baa149ec8b2869175dab43818b0b56348bd09bf2000fc814d"
+               },
+    "orgaos":  {
+                   "ssd":  {
+                               "desgaste":  0,
+                               "valor_cru":  "Percentage Used: 0% (StorageReliabilityCounter)",
+                               "estado":  "saudavel"
+                           },
+                   "bateria":  {
+                                   "desgaste":  0.603,
+                                   "saude_pct":  81.9,
+                                   "estado":  "atencao",
+                                   "recargas":  472
+                               },
+                   "memoria":  {
+                                   "desgaste":  0.79,
+                                   "swap_frequente":  false,
+                                   "estado":  "atencao"
+                               }
+               }
 }
