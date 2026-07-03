@@ -1,0 +1,30 @@
+{
+  "versao": "1",
+  "serie": "BR-69-68D7",
+  "maquina": {
+    "modelo": "20W1S6UD00",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "ram_gb": 16,
+    "armazenamento_gb": 256,
+    "so": "Windows 11",
+    "comprado_em": null
+  },
+  "aferido_em": "2026-07-03T15:27:46+00:00",
+  "agente": {
+    "nome": "lastro-agent",
+    "versao": "1.5.0",
+    "sha256": "95eb4a0941fec76363f72d090accc98cb8549751979b5b3809b0316df6bac4f6"
+  },
+  "orgaos": {
+    "ssd": {
+      "desgaste": 0.13,
+      "valor_cru": "Percentage Used: 13%",
+      "estado": "saudavel"
+    },
+    "memoria": {
+      "desgaste": 0.77,
+      "swap_frequente": false,
+      "estado": "atencao"
+    }
+  }
+}

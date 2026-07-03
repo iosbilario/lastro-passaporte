@@ -1,0 +1,7 @@
+{
+  "descricao": "Indice da Caderneta, mantido pelo lastro-agent. O site descobre os laudos por aqui.",
+  "sample": false,
+  "laudos": [
+    "2026-07-03.json"
+  ]
+}
